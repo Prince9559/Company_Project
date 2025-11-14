@@ -1,0 +1,53 @@
+.admin-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+}
+
+.admin-card {
+  background: #fff;
+  padding: 35px;
+  width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.admin-heading {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.admin-button {
+  padding: 12px 25px;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.admin-button:hover {
+  background: #0069d9;
+}
+
+.session-box {
+  margin-top: 20px;
+  text-align: left;
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.admin-video {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
